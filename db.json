@@ -1,0 +1,82 @@
+{
+  "quotes": [
+    {
+      "id": "1",
+      "text": "Code is like humor. When you have to explain it, it’s bad.",
+      "author": "Cory House",
+      "category": "funny"
+    },
+    {
+      "id": "2",
+      "text": "Kindness is free, sprinkle that stuff everywhere.",
+      "author": "Anonymous",
+      "category": "sweet"
+    },
+    {
+      "id": "3",
+      "text": "Life is better when you're laughing.",
+      "author": "Anonymous",
+      "category": "sweet"
+    },
+    {
+      "id": "4",
+      "text": "Every day is a fresh start.",
+      "author": "Anonymous",
+      "category": "sweet"
+    },
+    {
+      "id": "5",
+      "text": "I am not lazy, I am on energy saving mode.",
+      "author": "Anonymous",
+      "category": "funny"
+    },
+    {
+      "id": "6",
+      "text": "I'm on a seafood diet. I see food and I eat it.",
+      "author": "Anonymous",
+      "category": "funny"
+    },
+    {
+      "id": "7",
+      "text": "Why don't scientists trust atoms? Because they make up everything.",
+      "author": "Anonymous",
+      "category": "funny"
+    },
+    {
+      "id": "8",
+      "text": "The only mystery in life is why the kamikaze pilots wore helmets.",
+      "author": "Al McGuire",
+      "category": "dark"
+    },
+    {
+      "id": "9",
+      "text": "We are all searching for someone whose demons play well with ours.",
+      "author": "Anonymous",
+      "category": "dark"
+    },
+    {
+      "id": "10",
+      "text": "Monsters are real, and ghosts are real too. They live inside us, and sometimes, they win.",
+      "author": "Stephen King",
+      "category": "dark"
+    },
+    {
+      "id": "11",
+      "text": "I'm not arguing, I'm just explaining why I'm right.",
+      "author": "Anonymous",
+      "category": "sarcastic"
+    },
+    {
+      "id": "12",
+      "text": "I would agree with you, but then we’d both be wrong.",
+      "author": "Anonymous",
+      "category": "sarcastic"
+    },
+    {
+      "id": "13",
+      "text": "Sarcasm is the body’s natural defense against stupidity.",
+      "author": "Anonymous",
+      "category": "sarcastic"
+    }
+  ]
+}
